@@ -1,0 +1,36 @@
+---
+layout: default
+title: Ph.D. Students
+permalink: /member/phd/
+---
+
+<div class="page-header">
+  <div class="page-header__inner">
+    <p class="breadcrumb"><a href="/">Home</a> / Member / Ph.D.</p>
+    <h1>Ph.D. Students</h1>
+  </div>
+</div>
+
+<div class="container">
+  <div class="member-grid">
+
+    {% assign phd_members = site.data.members | where: "degree", "PhD" %}
+    {% for m in phd_members %}
+    <div class="member-card">
+      {% if m.photo %}
+      <img src="{{ m.photo }}" alt="{{ m.name_ko | default: m.name }}">
+      {% else %}
+      <div style="aspect-ratio:3/4; background:var(--gray-100); display:flex; align-items:center; justify-content:center; color:var(--gray-300); font-size:3rem;">👤</div>
+      {% endif %}
+      <div class="member-card__body">
+        <div class="member-card__badge">Ph.D. Student</div>
+        <div class="member-card__name">{{ m.name_ko | default: m.name }}</div>
+        {% if m.name_en %}<div class="member-card__name-en">{{ m.name_en }}</div>{% endif %}
+        {% if m.email %}<div class="member-card__email">{{ m.email }}</div>{% endif %}
+        {% if m.topics %}<div class="member-card__topics">{{ m.topics | join: "<br>" }}</div>{% endif %}
+      </div>
+    </div>
+    {% endfor %}
+
+  </div>
+</div>

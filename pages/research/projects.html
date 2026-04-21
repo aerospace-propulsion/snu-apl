@@ -1,0 +1,44 @@
+---
+layout: default
+title: Projects
+permalink: /research/projects/
+---
+
+<div class="page-header">
+  <div class="page-header__inner">
+    <p class="breadcrumb"><a href="/">Home</a> / Research / Projects</p>
+    <h1>Projects</h1>
+  </div>
+</div>
+
+<div class="container">
+
+  <h2 class="section-title">Current Projects</h2>
+  <ul class="project-list">
+    {% for p in site.data.projects.current %}
+    <li class="project-item">
+      <div>
+        <div class="project-item__title">{{ p.title }}</div>
+        <div class="project-item__funder">{{ p.funder }}</div>
+      </div>
+      <div class="project-item__period">{{ p.period }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <br><br>
+
+  <h2 class="section-title">Past Projects</h2>
+  <ul class="project-list">
+    {% for p in site.data.projects.past %}
+    <li class="project-item">
+      <div>
+        <div class="project-item__title">{{ p.title }}</div>
+        <div class="project-item__funder">{{ p.funder }}</div>
+      </div>
+      <div class="project-item__period">{{ p.period }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+
+</div>

@@ -1,0 +1,37 @@
+title: "APL — 항공우주추진연구실"
+description: "Seoul National University Aerospace Propulsion Laboratory"
+baseurl: ""
+url: "https://apl-snu.github.io"   # 실제 GitHub Pages URL로 변경
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+
+# Include pages/ folder
+include:
+  - pages
+
+# Permalink style
+permalink: /:path/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: "_posts"
+      type: "posts"
+    values:
+      layout: post
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+
+# Exclude from build
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

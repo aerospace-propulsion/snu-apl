@@ -1,0 +1,50 @@
+# _data/news.yml
+# 새 소식 추가: 목록 맨 위에 추가 (최신순 유지)
+
+- title: "2026 KSAS Spring Conference"
+  date: "2026-04-06"
+  slug: "2026-ksas-spring"
+
+- title: "[Awards] ICFD 2025 Best Presentation Award for young Researcher"
+  date: "2026-01-21"
+  slug: "icfd-award"
+
+- title: "2025 BrainLink X-Lab Day"
+  date: "2025-12-07"
+  slug: "brainlink-2025"
+
+- title: "ICFD 2025"
+  date: "2025-11-17"
+  slug: "icfd-2025"
+
+- title: "2025 대학연대 지역인재양성 사업: 극초음속 유동 실습 프로그램"
+  date: "2025-11-10"
+  slug: "hypersonic-program-2025-2"
+
+- title: "우주 융복합기술 포럼 (Space Convergence Technology Forum)"
+  date: "2025-09-18"
+  slug: "space-convergence-forum"
+
+- title: "The 79th Commencement"
+  date: "2025-09-12"
+  slug: "commencement-79th"
+
+- title: "2025 대학연대 지역인재양성 사업: 극초음속 유동 실습 프로그램"
+  date: "2025-08-15"
+  slug: "hypersonic-program-2025"
+
+- title: "ISSW35"
+  date: "2025-07-17"
+  slug: "issw35"
+
+- title: "2025 KSAS Space Conference"
+  date: "2025-07-03"
+  slug: "ksas-space-2025"
+
+- title: "Lab Dinner"
+  date: "2025-04-10"
+  slug: "lab-dinner-2025"
+
+- title: "The 79th Commencement"
+  date: "2025-03-02"
+  slug: "commencement-79th-spring"

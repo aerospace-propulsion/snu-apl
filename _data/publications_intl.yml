@@ -1,0 +1,647 @@
+# _data/publications_intl.yml
+# 새 논문 추가: 목록 맨 위에 추가 (최신순 유지)
+# doi: 링크 필수, year: 정렬용
+
+- year: 2026
+  title: "Interaction of Ammonia Droplets with Spherically Expanding Laminar Lean Hydrogen-Air Flames"
+  authors: "L Engelmann, R Concettic, D Jun, BJ Lee, M Klein, J Hasslberger"
+  journal: "International Journal of Hydrogen Energy"
+  detail: "(2026) 229:154755"
+  doi: "https://doi.org/10.1016/j.ijhydene.2026.154755"
+
+- year: 2026
+  title: "Effects of hydrogen enrichment on the autoignition and lift-off behavior of ammonia jet flames in hot coflows"
+  authors: "D Jun, SH Cho, VM Reddy, BJ Lee"
+  journal: "Combustion and Flame"
+  detail: "(2026) 286:114820"
+  doi: "https://doi-org-ssl.libproxy.snu.ac.kr/10.1016/j.combustflame.2026.114820"
+
+- year: 2026
+  title: "Physics-informed neural networks in clean combustion: A pathway to sustainable aerospace propulsion"
+  authors: "M Mousavi, C Caldwell, J Baltes, FA Parizad, M Aljasem, BJ Lee, N Karimi"
+  journal: "Chemical Engineering Research and Design"
+  detail: "(2026) 226:258–281"
+  doi: "https://doi.org/10.1016/j.cherd.2026.01.008"
+
+- year: 2026
+  title: "neqFoam: An OpenFOAM-based Solver with a Unified Approach for the Thermochemical Non-Equilibrium Simulations"
+  authors: "Y Park, J Kim, J Nam, BJ Lee"
+  journal: "Computer Physics Communications"
+  detail: "(2026) 319:109940"
+  doi: "https://doi.org/10.1016/j.cpc.2025.109940"
+
+- year: 2026
+  title: "Investigation of Staging Techniques for Hydrocarbon-Assisted Ammonia Flames in a novel Dual-Stage Combustor"
+  authors: "G Udaybhanu, BR Giri, BJ Lee, KP Shrestha, WL Roberts, F Mauss, VM Reddy"
+  journal: "Combustion and Flame"
+  detail: "(2026) 284:114607"
+  doi: "https://doi.org/10.1016/j.combustflame.2025.114607"
+
+- year: 2026
+  title: "Experimental Investigation of Flow Enthalpy Effects on Boundary-Layer Transition over a Sharp Cone"
+  authors: "J Hur, J Nam, J Kim, J Kim, S Jeong, BJ Lee"
+  journal: "Aerospace Science and Technology"
+  detail: "(2026) 168:111169"
+  doi: "https://doi.org/10.1016/j.ast.2025.111169"
+
+- year: 2025
+  title: "A Data-driven Body Vortex Modeling for Engineering-Level Missile Aerodynamic Prediction"
+  authors: "D Jun, H Nam, H Yoo, BJ Lee, H Kim"
+  journal: "International Journal of Aeronautical & Space Sciences"
+  detail: "(2025) Available Online"
+  doi: "https://doi.org/10.1007/s42405-025-01082-7"
+
+- year: 2025
+  title: "Experimental study of nose-tip bluntness effects on hypersonic boundary-layer transition in a shock tunnel"
+  authors: "J Kim, J Nam, J Hur, J Kim, BJ Lee"
+  journal: "Scientific Reports"
+  detail: "(2025) 15:38301"
+  doi: "https://doi.org/10.1038/s41598-025-22323-5"
+
+- year: 2025
+  title: "On the Influence of the Small-Scale Flow on Cycle-to-Cycle Variations in Charge Diluted Spark-Ignition Engines"
+  authors: "L Engelmann, J Lee, BJ Lee, B Böhm"
+  journal: "Combustion and Flame"
+  detail: "(2025) 282:114470"
+  doi: "https://doi.org/10.1016/j.combustflame.2025.114470"
+
+- year: 2025
+  title: "Numerical Analysis of Misfire in an Automotive Lean-Burn Direct-Injection Spark-Ignition Engine"
+  authors: "L Engelmann, J Lee, BJ Lee, J Kim"
+  journal: "Case Studies in Thermal Engineering"
+  detail: "(2025) 74:106847"
+  doi: "https://doi.org/10.1016/j.csite.2025.106847"
+
+- year: 2025
+  title: "Spray structure of a multi-slit type throttleable gas-liquid pintle injector"
+  authors: "S Heo, I Kim, Y Yoon, BJ Lee"
+  journal: "Physics of Fluids"
+  detail: "(2025) 37:083328"
+  doi: "https://doi.org/10.1063/5.0274886"
+
+- year: 2025
+  title: "Numerical Investigation of a Supersonic Wind Tunnel Diffuser Optimization"
+  authors: "R Nicoletti, F Margani, L Armani, A Ingenito, C Fujio, H Ogawa, S Han, BJ Lee"
+  journal: "Aerospace"
+  detail: "(2025) 12(5):366"
+  doi: "https://doi.org/10.3390/aerospace12050366"
+
+- year: 2025
+  title: "Toward quantification of the information content in flow variables under cycle-to-cycle variations"
+  authors: "L Engelmann, C Welch, J Lee, BJ Lee, B Böhm"
+  journal: "International Journal of Engine Research"
+  detail: "(2025) Online"
+  doi: "https://doi.org/10.1177/14680874251326306"
+
+- year: 2025
+  title: "Experimental and numerical investigation of NH3 flames under the influence of hot flue gases in a novel two stage porous burner"
+  authors: "G Udaybhanu, M Srinivasarao, MB Rajguru Mohapatro, AG Abdul Jameel, BJ Lee, O Kuti, VM Reddy"
+  journal: "Fuel"
+  detail: "(2025) 396:135395"
+  doi: "https://doi.org/10.1016/j.fuel.2025.135395"
+
+- year: 2025
+  title: "Spray angle prediction model for a multi-slit type throttleable gas-liquid pintle injector"
+  authors: "S Heo, J Jeong, DH Kim, Y Yoon, BJ Lee"
+  journal: "Acta Astronautica"
+  detail: "(2025) 231:113–126"
+  doi: "https://doi.org/10.1016/j.actaastro.2025.01.067"
+
+- year: 2025
+  title: "Experimental and numerical analysis on influence of air staging in a tangential flow burner for pure ammonia combustion"
+  authors: "M Srinivasarao, S Kumar, BJ Lee, BR Giri, KP Shrestha, VM Reddy"
+  journal: "Applied Thermal Engineering"
+  detail: "(2025) 266:125580"
+  doi: "https://doi.org/10.1016/j.applthermaleng.2025.125580"
+
+- year: 2025
+  title: "A computational investigation of pressure effects on soot formation in counterflow diffusion flames of methane in MILD conditions"
+  authors: "S Garnayak, P Selvaraj, BJ Lee, VM Reddy"
+  journal: "Combustion and Flame"
+  detail: "(2025) 272:113863"
+  doi: "https://doi.org/10.1016/j.combustflame.2024.113863"
+
+- year: 2025
+  title: "Impact of flue gas recirculation methods on NO emissions and flame stability in a swirling methane burner"
+  authors: "SH Cho, G Lee, BJ Lee, A Song, C Lee, KM Lee"
+  journal: "Applied Thermal Engineering"
+  detail: "(2025) 261:125139"
+  doi: "https://doi.org/10.1016/j.applthermaleng.2024.125139"
+
+- year: 2025
+  title: "A Survey of research on lunar dust dispersal due to rocket plume impingement"
+  authors: "J Kim, J Kim, BJ Lee"
+  journal: "Acta Astronautica"
+  detail: "(2025) 227:67–95"
+  doi: "https://doi.org/10.1016/j.actaastro.2024.11.021"
+
+- year: 2025
+  title: "Nozzle Flow Characterization of the SNU Hypersonic Shock Tunnel"
+  authors: "J Kim, J Kim, J Hur, BJ Lee, IS Jeung"
+  journal: "International Journal of Aeronautical and Space Sciences"
+  detail: "(2025) 26:953–962"
+  doi: "https://doi.org/10.1007/s42405-024-00806-5"
+
+- year: 2024
+  title: "Guidelines for the Safe Handling of Hypergolic Propellants in Development of Space Propulsion Systems"
+  authors: "Y Ju, C Song, BJ Lee"
+  journal: "Journal of Propulsion and Energy"
+  detail: "(2024) 4(1):42–57"
+  doi: "https://doi.org/10.6108/JPNE.2024.4.1.042"
+
+- year: 2024
+  title: "Numerical Investigation of Scramjet Inlet Models for Side Spillage Reduction"
+  authors: "S Han, Y Park, J Park, J Nam, BJ Lee, HJ Lee"
+  journal: "Aerospace Science and Technology"
+  detail: "(2024) 153:109423"
+  doi: "https://doi.org/10.1016/j.ast.2024.109423"
+
+- year: 2024
+  title: "Experimental and Numerical Investigation of the Effects of Porous Bleed Systems on a Model Scramjet Inlet under High Backpressure Conditions"
+  authors: "Y Park, J Nam, BJ Lee, YJ Lee"
+  journal: "Aerospace Science and Technology"
+  detail: "(2024) 151:109264"
+  doi: "https://doi.org/10.1016/j.ast.2024.109264"
+
+- year: 2024
+  title: "Design Procedure of a Variable Rectangular Inlet for TBCC Engine Considering Mass Flow Requirements"
+  authors: "Y Kim, HJ Lee, BJ Lee"
+  journal: "International Journal of Aeronautical and Space Sciences"
+  detail: "(2024) 25:933–953"
+  doi: "https://doi.org/10.1007/s42405-024-00725-5"
+
+- year: 2024
+  title: "Modified Reacting Solver: A Simplified Approach for Capturing the Molecular and Flow Diffusivities for the Nonpremixed MILD Flames"
+  authors: "M Srinivasarao, BJ Lee, VM Reddy"
+  journal: "ACS Omega"
+  detail: "(2024) 9(14):15804–15817"
+  doi: "https://doi.org/10.1021/acsomega.3c07212"
+
+- year: 2024
+  title: "Large Eddy simulation of the effects of radiative heat loss on combustion instability prediction"
+  authors: "J Lee, D Jun, B Chun, SM Mousavi, BJ Lee, SA Faroughi"
+  journal: "Acta Astronautica"
+  detail: "(2024) 217:312–322"
+  doi: "https://doi.org/10.1016/j.actaastro.2024.01.045"
+
+- year: 2024
+  title: "Bubble Generation Mechanisms in Microchannel under Microgravity and Heterogeneous Wettability"
+  authors: "SM Mousavi, J Lee, BJ Lee, D Jarrahbashi, N Karimi, SA Faroughi"
+  journal: "Physics of Fluids"
+  detail: "(2024) 36:023351 — Editor's Pick & Featured Article"
+  doi: "https://doi.org/10.1063/5.0188262"
+
+- year: 2024
+  title: "Numerical Investigation of the Dynamic Instability of a Re-entry Capsule in Transonic Flow"
+  authors: "S Han, BJ Lee, MA Furudate, H Nagai"
+  journal: "AIAA Journal"
+  detail: "(2024) 62(2):449–459"
+  doi: "https://arc.aiaa.org/doi/10.2514/1.J063428"
+
+- year: 2024
+  title: "Numerical study on the reinitiation mechanism of detonation propagating through double slits in a planar channel"
+  authors: "D Jun, D Kwon, BJ Lee"
+  journal: "Combustion and Flame"
+  detail: "(2024) 261:113271"
+  doi: "https://doi.org/10.1016/j.combustflame.2023.113271"
+
+- year: 2024
+  title: "Numerical analysis of the enrichment of CH4/H2 in ammonia combustion in a hot co-flow environment"
+  authors: "M Srinivasarao, D Jun, BJ Lee, VM Reddy"
+  journal: "International Journal of Hydrogen Energy"
+  detail: "(2024) 55:1071–1089"
+  doi: "https://doi.org/10.1016/j.ijhydene.2023.11.160"
+
+- year: 2024
+  title: "The potential for anti-icing wing and aircraft applications of mixed-wettability surfaces – a comprehensive review"
+  authors: "SM Mousavi, F Sotoudeh, B Chun, BJ Lee, N Karimi, SA Faroughi"
+  journal: "Cold Regions Science and Technology"
+  detail: "(2024) 217:104042"
+  doi: "https://doi.org/10.1016/j.coldregions.2023.104042"
+
+- year: 2024
+  title: "On the effects of adding syngas to an ammonia-MILD combustion regime—A computational study of the reaction zone structure"
+  authors: "SM Mousavi, BJ Lee, J Kim, F Sotoudeh, B Chun, D Jun, N Karimi, J Abolfazli Esfahani"
+  journal: "International Journal of Hydrogen Energy"
+  detail: "(2024) 52:226–240"
+  doi: "https://doi.org/10.1016/j.ijhydene.2023.03.441"
+
+- year: 2023
+  title: "Quantitative comparison of dam break and bubble flows based on CF-VOF and IR-VOF schemes"
+  authors: "J Lee, SM Mousavi, BJ Lee, SA Faroughi"
+  journal: "International Journal of Modern Physics C"
+  detail: "(2023) 35:2450062"
+  doi: "https://dx.doi.org/10.1142/S0129183124500621"
+
+- year: 2023
+  title: "Parametric instability in propagating flames and the impact of hydrogen enrichment on the onset of secondary instability"
+  authors: "D Jun, BJ Lee"
+  journal: "Physics of Fluids"
+  detail: "(2023) 35:106117"
+  doi: "https://doi.org/10.1063/5.0173083"
+
+- year: 2023
+  title: "On the Effects of Fractal Geometry on Reacting/Non-Reacting Flows in a Low-Swirl Burner: A Numerical Study with Large-Eddy Simulation"
+  authors: "B Chun, SM Mousavi, J Lee, BJ Lee, SA Faroughi"
+  journal: "Case Studies in Thermal Engineering"
+  detail: "(2023) 49:103385"
+  doi: "https://doi.org/10.1016/j.csite.2023.103385"
+
+- year: 2023
+  title: "Impact of Hybrid Surfaces on the Droplet Breakup Dynamics in Microgravity Slug Flow: A Dynamic Contact Angle Analysis"
+  authors: "SM Mousavi, D Jarrahbashi, BJ Lee, N Karimi, SA Faroughi"
+  journal: "Physics of Fluids"
+  detail: "(2023) 35:072003"
+  doi: "https://doi.org/10.1063/5.0159118"
+
+- year: 2023
+  title: "Validation of Numerical Simulations for Investigating Flow Control in Hypersonic Inlets"
+  authors: "Y Park, J Nam, Y Kim, D Jun, BJ Lee, YJ Lee"
+  journal: "Aerospace Science and Technology"
+  detail: "(2023) 140:108452"
+  doi: "https://doi.org/10.1016/j.ast.2023.108452"
+
+- year: 2023
+  title: "Experimental and numerical investigation on ultra-high intensity premixed LPG-air combustion in a novel porous stack burner"
+  authors: "D Sharma, BJ Lee, S KK Dash, VM Reddy"
+  journal: "Energy"
+  detail: "(2023) 272:127148"
+  doi: "https://doi.org/10.1016/j.energy.2023.127148"
+
+- year: 2023
+  title: "Deep residual neural network for predicting aerodynamic coefficient changes with ablation"
+  authors: "DH Lee, DU Lee, S Han, S Seo, BJ Lee, J Ahn"
+  journal: "Aerospace Science and Technology"
+  detail: "(2023) 136:108207"
+  doi: "https://doi.org/10.1016/j.ast.2023.108207"
+
+- year: 2023
+  title: "Natural and synthetic superhydrophobic surfaces: A review of the fundamentals"
+  authors: "F Sotoudeh, SM Mousavi, N Karimi, BJ Lee, J Abolfazli Esfahani, M K.D Manshadi"
+  journal: "Alexandria Engineering Journal"
+  detail: "(2023) 68:587–609"
+  doi: "https://doi.org/10.1016/j.aej.2023.01.058"
+
+- year: 2023
+  title: "Chemical kinetic analysis to study the potential of fuel staging in reducing the emissions from NH3/CH4-air combustion at different pressures"
+  authors: "Y Vijrumbana, AS Singh, BJ Lee, VM Reddy"
+  journal: "Fuel"
+  detail: "(2023) 339:127404"
+  doi: "https://doi.org/10.1016/j.fuel.2023.127404"
+
+- year: 2023
+  title: "Selecting the safe area and finding proper ventilation in the spread of the COVID-19 Virus"
+  authors: "S Karami, E Lakzian, S Shabani, S Dykas, F Salmani, BJ Lee, ME Warkiani, HD Kim, G Ahmai"
+  journal: "Energies"
+  detail: "(2023) 16(4):1672"
+  doi: "https://doi.org/10.3390/en16041672"
+
+- year: 2023
+  title: "Passive Control Optimization of Condensation Flow in Steam Turbine Blades"
+  authors: "E Lakzian, S Yazdani, BJ Lee"
+  journal: "International Journal of Mechanical Sciences"
+  detail: "(2023) 237:107804"
+  doi: "https://doi.org/10.1016/j.ijmecsci.2022.107804"
+
+- year: 2022
+  title: "Investigation of bubble structure in a microchannel under microgravity conditions: Effects of discontinuous wettability with dynamic contact angle"
+  authors: "SM Mousavi, BJ Lee"
+  journal: "Acta Astronautica"
+  detail: "(2022) 201:394–400"
+  doi: "https://doi.org/10.1016/j.actaastro.2022.09.048"
+
+- year: 2022
+  title: "Effect of hybrid wall contact angles on slug flow behavior in a T-junction microchannel: A numerical study"
+  authors: "SM Mousavi, F Sotoudeh, BJ Lee, M Paydari, N Karimi"
+  journal: "Colloids and Surfaces A"
+  detail: "(2022) 650:129677"
+  doi: "https://doi.org/10.1016/j.colsurfa.2022.129677"
+
+- year: 2022
+  title: "On the effects of NH3 addition to a reacting mixture of H2/CH4 under MILD combustion regime"
+  authors: "SM Mousavi, F Sotoudeh, D Jun, BJ Lee, JA Esfahani, N Karimi"
+  journal: "Fuel"
+  detail: "(2022) 326:125096"
+  doi: "https://doi.org/10.1016/j.fuel.2022.125096"
+
+- year: 2022
+  title: "Numerical investigations on tri-fuel chemical kinetics of hydrogen + Methane +LPG/air mixtures using reduced skeletal mechanism"
+  authors: "D Sharma, AS Singh, R Alsulami, BJ Lee, SK Dash, VM Reddy"
+  journal: "International Journal of Hydrogen Energy"
+  detail: "(2022) 47(54):23038–23059"
+  doi: "https://doi.org/10.1016/j.ijhydene.2022.05.095"
+
+- year: 2022
+  title: "Kinetic study of plasma assisted oxidation of H2 for an undiluted lean mixture"
+  authors: "R Snoeckx, D Jun, BJ Lee, MS Cha"
+  journal: "Combustion and Flame"
+  detail: "(2022) 242:112205"
+  doi: "https://doi.org/10.1016/j.combustflame.2022.112205"
+
+- year: 2022
+  title: "Examination of the effects of porosity upon intensification of thermal storage of PCMs in a shell-and-tube type system"
+  authors: "M Abbasi, SM Mousavi, BJ Lee, JA Esfahani, N Karimi, MY Mamaghani"
+  journal: "Case Studies in Thermal Engineering"
+  detail: "(2022) 33:101963"
+  doi: "https://doi.org/10.1016/j.csite.2022.101963"
+
+- year: 2021
+  title: "Geometrical inlet effects on the behavior of a non-premixed fully turbulent syngas combustion; a numerical study"
+  authors: "F Sotoudeh, J Abolfazli-Esfahani, E Goshtasbi-Rad, N Karimi, BJ Lee, IS Jeung, MKD Manshadi, KC Kim"
+  journal: "Acta Astronautica"
+  detail: "(2021) 189:1–9"
+  doi: "https://doi.org/10.1016/j.actaastro.2021.08.021"
+
+- year: 2021
+  title: "Effect of the preheated oxidizer temperature on soot formation and flame structure in turbulent methane-air diffusion flames at 1 and 3 atm"
+  authors: "S Garnayak, S Mohapatra, SK Dash, BJ Lee, VM Reddy"
+  journal: "Energies"
+  detail: "(2021) 14(12):3671"
+  doi: "https://doi.org/10.3390/en14123671"
+
+- year: 2021
+  title: "NOx emission characteristics of CH4 versus O2/CO2 counterflow non-premixed flames at various pressures up to 300 atm"
+  authors: "KS Jung, HS Pak, ND Nguyen, BJ Lee, CS Yoo"
+  journal: "Fuel"
+  detail: "(2021) 299:120411"
+  doi: "https://doi.org/10.1016/j.fuel.2021.120411"
+
+- year: 2021
+  title: "Understanding droplet collision with superhydrophobic-hydrophobic–hydrophilic hybrid surfaces"
+  authors: "SM Mousavi, R Kamali, F Sotoudeh, N Karimi, BJ Lee, D Khojastesh"
+  journal: "Colloids and Surfaces A"
+  detail: "(2021) 614:126140"
+  doi: "https://doi.org/10.1016/j.colsurfa.2021.126140"
+
+- year: 2021
+  title: "Wavefront distortion due to the shock wave and boundary layer in the supersonic flow over a compression ramp"
+  authors: "S Lee, BJ Lee, IS Jeung"
+  journal: "Aerospace Science and Technology"
+  detail: "(2021) 110:106489"
+  doi: "https://doi.org/10.1016/j.ast.2021.106489"
+
+- year: 2021
+  title: "Real-gas-flamelet-model-based numerical simulation and combustion instability analysis of a GH2/LOX rocket combustor with multiple injectors"
+  authors: "WS Hwang, BK Sung, W Han, KY Huh, BJ Lee, HS Han, CH Sohn, JY Choi"
+  journal: "Energies"
+  detail: "(2021) 14(2):419"
+  doi: "https://doi.org/10.3390/en14020419"
+
+- year: 2021
+  title: "Numerical and chemical kinetic analysis to evaluate the effect of steam dilution and pressure on combustion of n-dodecane in a swirling flow environment"
+  authors: "S Mohapatra, S Garnayak, BJ Lee, AM Elbaz, WL Roberts, SK Dash, MR Vanteru"
+  journal: "Fuel"
+  detail: "(2021) 288:119710"
+  doi: "https://doi.org/10.1016/j.fuel.2020.119710"
+
+- year: 2021
+  title: "Numerical investigation of the plasma assisted MILD combustion of a CH4/H2 fuel blend under various working conditions"
+  authors: "SM Mousavi, R Kamali, F Sotoudeh, N Karimi, BJ Lee"
+  journal: "Journal of Energy Resources Technology"
+  detail: "(2021) 143(6):062302"
+  doi: "https://doi.org/10.1115/1.4048507"
+
+- year: 2020
+  title: "Numerical simulation of a GH2/LOx single injector combustor and the effect of the turbulent Schmidt number"
+  authors: "WS Hwang, W Han, KY Huh, J Kim, BJ Lee, JY Choi"
+  journal: "Energies"
+  detail: "(2020) 13(24):6616"
+  doi: "https://doi.org/10.3390/en13246616"
+
+- year: 2020
+  title: "Response characteristics of a laminar premixed flame to acoustic perturbations"
+  authors: "H Lee, BJ Lee"
+  journal: "Journal of Propulsion and Energy"
+  detail: "(2020) 1(1):24–31"
+  doi: "https://doi.org/10.6108/JPNE.2020.1.1.024"
+
+- year: 2020
+  title: "Effects of differential diffusion on the stabilization of unsteady lean premixed flames behind a bluff-body"
+  authors: "YJ Kim, BJ Lee, HG Im"
+  journal: "Flow, Turbulence and Combustion"
+  detail: "(2020) 106:1125–1141"
+  doi: "https://doi.org/10.1007/s10494-020-00217-y"
+
+- year: 2020
+  title: "Dynamics and stability of premixed hydrogen-air flames in square microchannels with wall temperature gradients"
+  authors: "S Lee, BJ Lee"
+  journal: "Proceedings of the Combustion Institute"
+  detail: "(2020) 38(2):1933–1943"
+  doi: "https://doi.org/10.1016/j.proci.2020.06.014"
+
+- year: 2020
+  title: "Study on decay characteristics of vertical four-vortex system for increasing airport capacity"
+  authors: "J Cho, BJ Lee, T Misaka, K Yee"
+  journal: "Aerospace Science and Technology"
+  detail: "(2020) 105:106017"
+  doi: "https://doi.org/10.1016/j.ast.2020.106017"
+
+- year: 2020
+  title: "Numerical analysis of thermochemical nonequilibrium flows in a model scramjet engine"
+  authors: "S Han, S Lee, BJ Lee"
+  journal: "Energies"
+  detail: "(2020) 13(3):606"
+  doi: "https://doi.org/10.3390/en13030606"
+
+- year: 2020
+  title: "Large Eddy Simulation on the effects of pressure on syngas/air turbulent nonpremixed jet flames"
+  authors: "PP Ciottoli, BJ Lee, PE Lapenna, RM Galassi, FEH Pérez, E Martelli, M Valorani, HG Im"
+  journal: "Combustion Science and Technology"
+  detail: "(2020) 192(10):1963–1996"
+  doi: "https://doi.org/10.1080/00102202.2019.1632300"
+
+- year: 2019
+  title: "Experimental study on the discharge coefficient of bi-swirl coaxial injectors"
+  authors: "K Ahn, BJ Lee"
+  journal: "Journal of Applied Fluid Mechanics"
+  detail: "(2019) 12(5):1439–1447"
+  doi: "https://doi.org/10.29252/jafm.12.05.29533"
+
+- year: 2019
+  title: "Three-dimensional simulation of ionic wind in a laminar premixed Bunsen flame subjected to a transverse DC electric field"
+  authors: "M Belhi, BJ Lee, MS Cha, HG Im"
+  journal: "Combustion and Flame"
+  detail: "(2019) 202:90–106"
+  doi: "https://doi.org/10.1016/j.combustflame.2019.01.005"
+
+- year: 2019
+  title: "Analysis of active cooling panels in a scramjet combustor considering the thermal cracking of hydrocarbon fuel"
+  authors: "P Sreekireddy, TKK Reddy, P Selvaraj, VM Reddy, BJ Lee"
+  journal: "Applied Thermal Engineering"
+  detail: "(2019) 147:231–241"
+  doi: "https://doi.org/10.1016/j.applthermaleng.2018.10.078"
+
+- year: 2019
+  title: "Detonation onset in a thermally stratified constant volume reactor"
+  authors: "A Sow, BJ Lee, FEH Pérez, HG Im"
+  journal: "Proceedings of the Combustion Institute"
+  detail: "(2019) 37(3):3529–3536"
+  doi: "https://doi.org/10.1016/j.proci.2018.08.043"
+
+- year: 2019
+  title: "Hydrodynamic and chemical scaling for blow-off dynamics of lean premixed flames stabilized on a meso-scale bluff-body"
+  authors: "YJ Kim, BJ Lee, HG Im"
+  journal: "Proceedings of the Combustion Institute"
+  detail: "(2019) 37(2):1831–1841"
+  doi: "https://doi.org/10.1016/j.proci.2018.05.026"
+
+- year: 2019
+  title: "Revisiting unsteady shock-induced combustion with modern analysis techniques"
+  authors: "PK Pavalavanni, CH Sohn, BJ Lee, JY Choi"
+  journal: "Proceedings of the Combustion Institute"
+  detail: "(2019) 37(3):3637–3644"
+  doi: "https://doi.org/10.1016/j.proci.2018.07.094"
+
+- year: 2018
+  title: "Differential diffusion effect on the stabilization characteristics of autoignited laminar lifted methane/hydrogen jet flames in heated coflow air"
+  authors: "KS Jung, SO Kim, T Lu, SH Chung, BJ Lee, CS Yoo"
+  journal: "Combustion and Flame"
+  detail: "(2018) 198:305–319"
+  doi: "https://doi.org/10.1016/j.combustflame.2018.09.026"
+
+- year: 2018
+  title: "Numerical study of the effects of a counterflow jet on the drag reduction of a blunt body in a hypersonic flow"
+  authors: "H Yoon, HJ Lee, BJ Lee, IS Jeung"
+  journal: "International Journal of Aeronautical and Space Sciences"
+  detail: "(2018) 19(4):828–835"
+  doi: "https://doi.org/10.1007/s42405-018-0095-2"
+
+- year: 2018
+  title: "Dynamics of lean premixed flames stabilized on a meso-scale bluff-body in an unconfined flow field"
+  authors: "YJ Kim, BJ Lee, HG Im"
+  journal: "Mathematical Modelling of Natural Phenomena"
+  detail: "(2018) 13(6):48"
+  doi: "https://doi.org/10.1051/mmnp/2018051"
+
+- year: 2018
+  title: "Direct numerical simulations of reacting flows with detailed chemistry using many-core/GPU acceleration"
+  authors: "FEH Pérez, N Mukhadiyev, X Xu, A Sow, BJ Lee, R Sankaran, HG Im"
+  journal: "Computers and Fluids"
+  detail: "(2018) 173:73–79"
+  doi: "https://doi.org/10.1016/j.compfluid.2018.03.074"
+
+- year: 2017
+  title: "A computational study of the effects of DC electric fields on non-premixed counterflow methane-air flames"
+  authors: "M Belhi, BJ Lee, F Bisetti, HG Im"
+  journal: "Journal of Physics D: Applied Physics"
+  detail: "(2017) 50:494005"
+  doi: "https://doi.org/10.1088/1361-6463/aa94bb"
+
+- year: 2017
+  title: "Dynamics of bluff-body-stabilized lean premixed syngas flames in a meso-scale channel"
+  authors: "BJ Lee, HG Im"
+  journal: "Proceedings of the Combustion Institute"
+  detail: "(2017) 36(1):1569–1576"
+  doi: "https://doi.org/10.1016/j.proci.2016.06.129"
+
+- year: 2016
+  title: "An improved ghost-cell immersed boundary method for compressible flow simulations"
+  authors: "C Chi, BJ Lee, HG Im"
+  journal: "Int. J. Numer. Methods Fluids"
+  detail: "(2016) 83(2):132–148"
+  doi: "https://doi.org/10.1002/fld.4262"
+
+- year: 2016
+  title: "Ozone production with dielectric barrier discharge: effects of power source and humidity"
+  authors: "X Zhang, BJ Lee, HG Im, MS Cha"
+  journal: "IEEE Transactions on Plasma Science"
+  detail: "(2016) 44(10):2288–2296"
+  doi: "https://doi.org/10.1109/TPS.2016.2601246"
+
+- year: 2016
+  title: "Detonation mode and frequency analysis under high loss conditions for stoichiometric propane-oxygen"
+  authors: "S Jackson, BJ Lee, JE Shepherd"
+  journal: "Combustion and Flame"
+  detail: "(2016) 167:24–38"
+  doi: "https://doi.org/10.1016/j.combustflame.2016.02.030"
+
+- year: 2016
+  title: "DC field response of one-dimensional flames using an ionized layer model"
+  authors: "Y Xiong, DG Park, BJ Lee, SH Chung, MS Cha"
+  journal: "Combustion and Flame"
+  detail: "(2016) 163:317–325"
+  doi: "https://doi.org/10.1016/j.combustflame.2015.10.007"
+
+- year: 2016
+  title: "A computational study of ethylene–air sooting flames: effects of large polycyclic aromatic hydrocarbons"
+  authors: "P Selvaraj, PG Arias, BJ Lee, HG Im, Y Wang, Y Gao, S Park, SM Sarathy, T Lu, SH Chung"
+  journal: "Combustion and Flame"
+  detail: "(2016) 163:427–436"
+  doi: "https://doi.org/10.1016/j.combustflame.2015.10.017"
+
+- year: 2015
+  title: "A novel numerical flux for the 3D Euler equations with general equation of state"
+  authors: "EF Toro, CE Castro, BJ Lee"
+  journal: "Journal of Computational Physics"
+  detail: "(2015) 303:80–94"
+  doi: "https://doi.org/10.1016/j.jcp.2015.09.037"
+
+- year: 2015
+  title: "Dynamics of bluff-body-stabilized premixed hydrogen/air flames in a narrow channel"
+  authors: "BJ Lee, CS Yoo, HG Im"
+  journal: "Combustion and Flame"
+  detail: "(2015) 162:2602–2609"
+  doi: "https://doi.org/10.1016/j.combustflame.2015.03.009"
+
+- year: 2013
+  title: "Multi-phase simulation of ammonium nitrate emulsion detonations"
+  authors: "S Schoch, N Nikiforakis, BJ Lee, R Saurel"
+  journal: "Combustion and Flame"
+  detail: "(2013) 160(9):1883–1899"
+  doi: "https://doi.org/10.1016/j.combustflame.2013.03.033"
+
+- year: 2013
+  title: "The propagation of detonation waves in nonideal condensed-phase explosives confined by high sound-speed materials"
+  authors: "S Schoch, N Nikiforakis, BJ Lee"
+  journal: "Physics of Fluids"
+  detail: "(2013) 25:086102"
+  doi: "https://doi.org/10.1063/1.4817069"
+
+- year: 2013
+  title: "Adaptive Osher-type scheme for the Euler equations with highly nonlinear equations of state"
+  authors: "BJ Lee, EF Toro, CE Castro, N Nikiforakis"
+  journal: "Journal of Computational Physics"
+  detail: "(2013) 246:165–183"
+  doi: "https://doi.org/10.1016/j.jcp.2013.03.046"
+
+- year: 2011
+  title: "Flow characteristics of small-sized supersonic inlets"
+  authors: "HJ Lee, BJ Lee, SD Kim, IS Jeung"
+  journal: "Journal of Propulsion and Power"
+  detail: "(2011) 27(2):306–318"
+  doi: "https://doi.org/10.2514/1.46101"
+
+- year: 2010
+  title: "Aerodynamic heating characteristics over a protuberance in hypersonic flows using fast response thermo gauges"
+  authors: "HJ Lee, BJ Lee, IS Jeung, SL Kim, IS Kim"
+  journal: "International Journal of Aeronautical and Space Sciences"
+  detail: "(2010) 11(3):193"
+  doi: "https://doi.org/10.5139/IJASS.2010.11.3.193"
+
+- year: 2010
+  title: "Investigation of the pseudo-shock wave in a two-dimensional supersonic inlet"
+  authors: "HJ Lee, BJ Lee, SD Kim, IS Jeung"
+  journal: "Journal of Visualization"
+  detail: "(2010) 13(1):25–32"
+  doi: "https://doi.org/10.1007/s12650-009-0008-3"
+
+- year: 2009
+  title: "Robust HLLC Riemann solver with weighted average flux scheme for strong shock"
+  authors: "SD Kim, BJ Lee, HJ Lee, IS Jeung"
+  journal: "Journal of Computational Physics"
+  detail: "(2009) 228(20):7634–7642"
+  doi: "https://doi.org/10.1016/j.jcp.2009.07.006"
+
+- year: 2009
+  title: "Numerical study of spontaneous ignition of pressurized hydrogen released by the failure of a rupture disk into a tube"
+  authors: "BJ Lee, IS Jeung"
+  journal: "International Journal of Hydrogen Energy"
+  detail: "(2009) 34(20):8763–8769"
+  doi: "https://doi.org/10.1016/j.ijhydene.2009.08.034"
+
+- year: 2009
+  title: "Realization of contact resolving approximate Riemann solvers for strong shock and expansion flows"
+  authors: "SD Kim, BJ Lee, HJ Lee, IS Jeung, JY Choi"
+  journal: "International Journal for Numerical Methods in Fluids"
+  detail: "(2009) 62(10):1107–1133"
+  doi: "https://doi.org/10.1002/fld.2057"

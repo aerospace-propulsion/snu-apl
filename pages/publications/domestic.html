@@ -1,0 +1,32 @@
+---
+layout: default
+title: Domestic Journal
+permalink: /publications/domestic/
+---
+
+<div class="page-header">
+  <div class="page-header__inner">
+    <p class="breadcrumb"><a href="/">Home</a> / Publications / Domestic Journal</p>
+    <h1>Domestic Journal</h1>
+  </div>
+</div>
+
+<div class="container">
+  <ul class="pub-list">
+    {% for p in site.data.publications_dom %}
+    <li class="pub-item">
+      <div>
+        <div class="pub-item__title">
+          <a href="{{ p.doi }}" target="_blank">{{ p.title }}</a>
+        </div>
+        <div class="pub-item__meta">
+          {{ p.authors }} —
+          <span class="pub-item__journal">{{ p.journal }}</span>
+          {{ p.detail }}
+        </div>
+      </div>
+      <div class="pub-item__year">{{ p.year }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

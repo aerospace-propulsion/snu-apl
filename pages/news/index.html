@@ -1,0 +1,36 @@
+---
+layout: default
+title: Board
+permalink: /news/
+---
+
+<div class="page-header">
+  <div class="page-header__inner">
+    <p class="breadcrumb"><a href="/">Home</a> / Board</p>
+    <h1>APL Update</h1>
+  </div>
+</div>
+
+<div class="container">
+  <p style="font-size:0.85rem; color:var(--gray-500); margin-bottom:2rem">
+    새 소식을 추가하려면 <code>_data/news.yml</code>에 항목을 추가하고,
+    <code>_posts/</code> 폴더에 해당 Markdown 파일을 작성하세요.
+  </p>
+
+  <div class="news-grid">
+    {% for item in site.data.news %}
+    <div class="news-card">
+      <div class="news-card__body">
+        <div class="news-card__date">{{ item.date }}</div>
+        <div class="news-card__title">
+          {% if item.slug %}
+          <a href="/news/{{ item.slug }}/" style="color:inherit">{{ item.title }}</a>
+          {% else %}
+          {{ item.title }}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>

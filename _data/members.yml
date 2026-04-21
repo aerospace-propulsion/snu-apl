@@ -1,0 +1,373 @@
+# _data/members.yml
+# Edit this file to update member information.
+# Fields: name, name_ko, name_en, degree (PhD/MS/Alumni), email, topics (list), photo (URL), current_position
+
+# ── Ph.D. Students ────────────────────────────────
+
+- name: Muhannad Alanazy
+  name_en: Muhannad Alanazy
+  degree: PhD
+  email: 2022-39533 [at] snu.ac.kr
+  topics:
+    - Hypersonic Combustion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/8.-무하나드_박사과정-e1725781604879.jpg
+
+- name: 김주훈
+  name_en: Juhoon Kim
+  degree: PhD
+  email: jhkim_rs [at] snu.ac.kr
+  topics:
+    - Reactive flow simulations
+    - Numerical boundary conditions
+    - Machine learning
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/3.-김주훈_박사과정_2.png
+
+- name: 김진영
+  name_en: Jinyoung Ted Kim
+  degree: PhD
+  email: kimted [at] snu.ac.kr
+  topics:
+    - Hypersonic shock tunnel experiment & flow diagnostics
+    - Temperature Sensitive Paint (TSP) for high enthalpy flow
+    - Dynamic instability analysis of atmospheric entry capsule
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2024/08/10.-김진영_박사과정.jpg
+
+- name: 김진휘
+  name_en: Jinhwi Kim
+  degree: PhD
+  email: harrykim0814 [at] snu.ac.kr
+  topics:
+    - Rarefied gas dynamics
+    - Hypersonic shock tunnel experiment
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/17.-김진휘_석사과정.jpg
+
+- name: 남준혁
+  name_en: Junhyuk Nam
+  degree: PhD
+  email: njh970101 [at] snu.ac.kr
+  topics:
+    - SCRamjet propulsion systems
+    - Hypersonic shock tunnel experiment
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/13.-남준혁_박사과정.jpg
+
+- name: 서성일
+  name_en: Seongil Seo
+  degree: PhD
+  email: manijeon [at] snu.ac.kr
+  topics:
+    - Space propulsion
+    - Space Situational Awareness (SSA)
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/11.-서성일_박사과정_1-e1725781841175.jpg
+
+- name: 송찬주
+  name_en: Chanju Song
+  degree: PhD
+  email: cosmoSCJ [at] snu.ac.kr
+  topics:
+    - Space propulsion
+    - Hypergolic propellant combustion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/7.-송찬주_박사과정_2.jpg
+
+- name: 이승수
+  name_en: Seungsoo Lee
+  degree: PhD
+  email: sadsoo [at] snu.ac.kr
+  topics:
+    - Explosion dynamics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/6.-이승수_박사과정_2.jpg
+
+- name: 이유리
+  name_en: Yuri Lee
+  degree: PhD
+  email: leeyuri_24 [at] snu.ac.kr
+  topics:
+    - Remote sensing
+    - Satellite systems
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2024/08/12.-이유리_박사과정-e1725781919327.jpg
+
+- name: 이현섭
+  name_en: Hyunseob Lee
+  degree: PhD
+  email: hyunseob.lee [at] snu.ac.kr
+  topics:
+    - Turbulent Combustion
+    - Thermoacoustic Instability
+    - Rocket Propulsion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2024/08/Cropped_Image.png
+
+- name: 전대영
+  name_en: Daeyoung Jun
+  degree: PhD
+  email: dy.jun [at] snu.ac.kr
+  topics:
+    - Thermo-acoustic instability
+    - E-field / Plasma-assisted combustion
+    - Flames and detonation dynamics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/5.-전대영_박사과정_1-e1725781981987.jpg
+
+- name: 정석현
+  name_en: SeogHyeon Jeong
+  degree: PhD
+  email: sh.jeong [at] snu.ac.kr
+  topics:
+    - Air-breathing electric propulsion
+    - Rarefied gas dynamics
+    - Regenerative cooling system for SCRamjet/Rocket engine
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/18.-정석현_석사과정_2.jpg
+
+- name: 조서희
+  name_en: Seohee Cho
+  degree: PhD
+  email: tjgml9797 [at] snu.ac.kr
+  topics:
+    - Hydrogen combustion
+    - Ammonia combustion
+    - Combustion diagnostics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2024/08/9.-조서희_박사과정-1-e1725844930335.jpg
+
+- name: 한서음
+  name_en: Seoeum Han
+  degree: PhD
+  email: seoeum96 [at] snu.ac.kr
+  topics:
+    - Re-entry aerodynamics
+    - Scramjet propulsion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/4.-한서음_박사과정-e1725845038883.jpg
+
+- name: 허정무
+  name_en: Jungmu Hur
+  degree: PhD
+  email: gjwjdan135 [at] snu.ac.kr
+  topics:
+    - Hypersonic flow diagnostics
+    - Hypersonic shock tunnel experiment
+    - Mars entry dynamics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/15.-허정무_석사과정.jpg
+
+# ── M.S. Students ─────────────────────────────────
+
+- name: 권나현
+  name_en: Nahyun Kwon
+  degree: MS
+  email: hyunna123 [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/권나현.jpg
+
+- name: 류지헌
+  name_en: Jiheon Ryu
+  degree: MS
+  email: ryu.nocturnal [at] snu.ac.kr
+  topics:
+    - High-Speed Aerodynamics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2025/02/22.-류지헌_석사과정.jpg
+
+- name: 박제률
+  name_en: Jeryul Park
+  degree: MS
+  email: jeryul.park [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/박제률.jpg
+
+- name: 박지원
+  name_en: Jiwon Park
+  degree: MS
+  email: batwon0817 [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/박지원.jpg
+
+- name: 서준
+  name_en: Joon Seo
+  degree: MS
+  email: seojoon [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/서준.jpg
+
+- name: 이동규
+  name_en: Donggyu Lee
+  degree: MS
+  email: dino9944 [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/이동규.jpg
+
+- name: 정휘원
+  name_en: Hwiwon Jeong
+  degree: MS
+  email: seoulhwiwon [at] snu.ac.kr
+  topics:
+    - Laser Debris Removal / Laser Ablation Propulsion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/21.-정휘원_석사과정-e1725782141942.jpg
+
+- name: 최은정
+  name_en: Eun Jeong Choi
+  degree: MS
+  role: M.S. Student/Staff
+  email: choi84 [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/최은정.jpg
+
+- name: 최익현
+  name_en: Ik Hyun Choi
+  degree: MS
+  email: cih0212 [at] snu.ac.kr
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/최익현.jpg
+
+- name: 허규돈
+  name_en: Kyu Don Heo
+  degree: MS
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2026/02/허규돈정복.jpg
+
+# ── Alumni ────────────────────────────────────────
+
+- name: Freshteh Sotoudeh
+  degree: Alumni
+  role: Research Associate (M.S.)
+  current_position: Pursuing Ph.D., University of Texas Austin
+  topics:
+    - Multi-phase Flow
+
+- name: Karl Fredrik Anflo
+  degree: Alumni
+  role: M.S.
+  current_position: Samsung Electronics
+  topics:
+    - Electric space propulsion
+    - Plasma simulation
+
+- name: Mahendra Reddy Vanteru
+  degree: Alumni
+  role: Professor at IIT Kharagpur
+  topics:
+    - MILD Combustion
+    - Emission Control
+
+- name: Rawdha Alhammadi
+  degree: Alumni
+  role: M.S.
+  current_position: Tawazun Technology and Innovation
+
+- name: 권도환
+  name_en: DoHwan Kwon
+  degree: Alumni
+  role: M.S.
+  current_position: Hyundai Rotem
+  topics:
+    - Supersonic combustion
+    - Machine learning (combustion)
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/14.-권도환_석사과정_졸업.jpg
+
+- name: 김성돈
+  name_en: Sung Don Kim
+  degree: Alumni
+  role: Ph.D. Staff Scientist
+  topics:
+    - Low swirl gas turbine combustor
+    - Numerical simulation of turbulent combustion
+
+- name: 김용수
+  name_en: Yongsu Kim
+  degree: Alumni
+  role: M.S.
+  current_position: Samsung Electronics
+  topics:
+    - Numerical simulation of supersonic flow
+    - Ramjet/SCramjet propulsion systems
+
+- name: 박윤식
+  name_en: Yoonsik Park
+  degree: Alumni
+  role: Ph.D.
+  current_position: Hyundai Heavy Industries
+  topics:
+    - Ramjet/SCRamjet propulsion systems
+    - Hypersonic and high-enthalpy aerothermodynamics
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/2.-박윤식_박사과정.jpg
+
+- name: 박정재
+  name_en: Jeongjae Park
+  degree: Alumni
+  role: M.S.
+  current_position: Hanwha Aerospace
+  topics:
+    - Hypersonic Flow
+
+- name: 송영두
+  name_en: YoungDoo Song
+  degree: Alumni
+  role: M.S.
+  topics:
+    - Hydrogen combustion
+    - Flame modeling
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2024/08/IMG_7107-e1725782050673.jpg
+
+- name: 윤정훈
+  name_en: Jeonghoon Yun
+  degree: Alumni
+  role: M.S.
+  current_position: Republic of Korea Army
+  topics:
+    - Space Situational Awareness (SSA)
+    - Space Operation
+
+- name: 이상윤
+  name_en: Sangyoon Lee
+  degree: Alumni
+  role: Ph.D.
+  current_position: Inha University
+  topics:
+    - Aero-optics
+    - Micro-scale combustion
+
+- name: 이정용
+  name_en: Jeongyong Lee
+  degree: Alumni
+  role: M.S.
+  current_position: Hyundai Motor Group
+  topics:
+    - Machine learning (Combustion & Aerodynamics)
+
+- name: 이종권
+  name_en: Jongkwon Lee
+  degree: Alumni
+  role: Ph.D.
+  topics:
+    - Turbulent combustion (gas turbine, IC engines)
+    - Multiphase flows
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/1.-이종권_박사과정.png
+
+- name: 이종윤
+  name_en: Jongyoon Lee
+  degree: Alumni
+  role: M.S.
+  current_position: Hanwha Aerospace
+  topics:
+    - Supersonic flow
+    - Fuel cell powered aircraft
+
+- name: 전병주
+  name_en: Byoungjoo Chun
+  degree: Alumni
+  role: M.S.
+  current_position: Innospace
+  topics:
+    - Low swirl gas turbine combustor
+    - Clean combustion
+
+- name: 주영준
+  name_en: Yeongjun Ju
+  degree: Alumni
+  role: M.S.
+  topics:
+    - Hypergolic propellant combustion
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/16.-주영준_석사과정_1-e1725782092677.jpeg
+
+- name: 홍슬기
+  name_en: Seulki Hong
+  degree: Alumni
+  role: M.S.
+  current_position: Hanwha Aerospace
+  topics:
+    - Supersonic flow
+    - Fuel cell powered aircraft
+
+- name: 황병욱
+  name_en: Byeonguk Hwang
+  degree: Alumni
+  role: M.S.
+  email: uk12221 [at] snu.ac.kr
+  topics:
+    - Aerodynamics and heat transfer
+  photo: https://apl.snu.ac.kr/wp-content/uploads/sites/111/2023/11/20.-황병욱_석사과정.png

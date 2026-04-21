@@ -1,0 +1,32 @@
+<nav class="nav">
+  <a class="nav__logo" href="{{ '/' | relative_url }}"><span>APL</span> · 항공우주추진연구실</a>
+  <ul class="nav__links">
+    <li><a href="{{ '/apl/' | relative_url }}" {% if page.url contains '/apl/' %}class="active"{% endif %}>APL</a></li>
+    <li>
+      <a href="#">Member</a>
+      <ul class="dropdown">
+        <li><a href="{{ '/member/pi/' | relative_url }}">PI</a></li>
+        <li><a href="{{ '/member/phd/' | relative_url }}">Ph.D.</a></li>
+        <li><a href="{{ '/member/ms/' | relative_url }}">M.S.</a></li>
+        <li><a href="{{ '/member/alumni/' | relative_url }}">Alumni</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">Research</a>
+      <ul class="dropdown">
+        <li><a href="{{ '/research/interests/' | relative_url }}">Research Interests</a></li>
+        <li><a href="{{ '/research/projects/' | relative_url }}">Projects</a></li>
+        <li><a href="{{ '/research/facilities/' | relative_url }}">Experimental Facilities</a></li>
+        <li><a href="{{ '/research/clusters/' | relative_url }}">Clusters</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">Publications</a>
+      <ul class="dropdown">
+        <li><a href="{{ '/publications/international/' | relative_url }}">International Journal</a></li>
+        <li><a href="{{ '/publications/domestic/' | relative_url }}">Domestic Journal</a></li>
+      </ul>
+    </li>
+    <li><a href="{{ '/news/' | relative_url }}" {% if page.url contains '/news/' %}class="active"{% endif %}>Board</a></li>
+  </ul>
+</nav>
